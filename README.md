@@ -17,33 +17,37 @@
 
 ## 👨‍💻 About Me
 
-```python
-anudeep = {
-    "role"       : "Data Analyst",
-    "location"   : "Plano, TX  (Open to Relocation)",
-    "education"  : "B.S. Computer Science — UMass Lowell  |  GPA: 3.7/4.0",
-    "tools"      : ["SQL", "Python", "Power BI", "Tableau", "scikit-learn"],
-    "databases"  : ["MySQL", "SQL Server", "Oracle", "Azure SQL", "BigQuery"],
-    "focus"      : "ETL Pipelines · Forecasting · KPI Dashboards · Statistical Analysis",
-    "certifications": ["Microsoft PL-300", "Google Data Analytics", "IBM Data Analyst"],
-}
-```
+<div align="center">
 
-<table>
-<tr>
-<td>📉</td><td>Reduced manual reporting by <b>35%</b> via automated Power BI dashboards</td>
-</tr>
-<tr>
-<td>⚡</td><td>Cut SQL query execution time by <b>~30%</b> through indexing & query restructuring</td>
-</tr>
-<tr>
-<td>🎯</td><td>Improved demand forecast accuracy by <b>15%</b> with time-series ML models</td>
-</tr>
-<tr>
-<td>📊</td><td>Processed and analyzed <b>5M+ record</b> operational datasets end-to-end</td>
-</tr>
-</table>
+Detail-oriented **Data Analyst** with hands-on experience processing **5M+ record datasets** and delivering end-to-end analytics solutions — ETL pipelines, forecasting models, and executive-facing KPI dashboards using SQL, Python, Power BI, and Tableau. Passionate about turning complex data into clear, actionable business insights.
 
+</div>
+
+<br/>
+
+<div align="center">
+
+| | |
+|:---:|:---|
+| 🎓 | **B.S. Computer Science** — University of Massachusetts Lowell &nbsp;·&nbsp; GPA: 3.7 / 4.0 |
+| 📍 | Plano, TX &nbsp;·&nbsp; Open to Relocation |
+| 💼 | 2+ Years of Experience in Data Analytics & BI |
+| 🏆 | Microsoft PL-300 &nbsp;·&nbsp; Google Data Analytics &nbsp;·&nbsp; IBM Data Analyst |
+
+</div>
+
+<br/>
+
+<div align="center">
+
+| Impact | Achievement |
+|:---:|:---|
+| 📉 **35%** | Reduction in manual reporting effort via automated Power BI dashboards |
+| ⚡ **~30%** | Faster SQL query execution through indexing & query restructuring |
+| 🎯 **15%** | Improvement in demand forecast accuracy using ML time-series models |
+| 📊 **5M+** | Records processed and analyzed end-to-end across multiple systems |
+
+</div>
 ---
 
 ## 🛠️ Tech Stack
